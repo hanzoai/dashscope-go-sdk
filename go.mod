@@ -1,6 +1,6 @@
 module github.com/hanzoai/dashscope-go-sdk
 
-go 1.26.5
+go 1.27.1
 
 require (
 	github.com/gabriel-vasile/mimetype v1.4.3
